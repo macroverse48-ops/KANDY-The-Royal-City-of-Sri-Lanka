@@ -1,0 +1,6 @@
+{
+  "name": "KANDY — The Royal City of Sri Lanka",
+  "description": "A cinematic luxury tourism experience dedicated to Kandy, Sri Lanka — featuring aerial videos, iconic heritage destinations, Kandyan culture, soundscapes, and curated photography.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
